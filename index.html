@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aisha Siddika Mim · Growth Partner &amp; AI Video Producer</title>
+<meta name="description" content="Aisha Siddika Mim, Growth Partner &amp; AI Motion Video Producer. Growth, brand, motion video and customer success for 40+ brands.">
+<meta property="og:title" content="Aisha Siddika Mim · Growth Partner &amp; AI Video Producer">
+<meta property="og:description" content="Growth, brand, motion video and customer success for 40+ brands.">
+<meta property="og:image" content="assets/img/me.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f6f2; --surface:#ffffff; --ink:#14161a; --muted:#5d6370; --line:#e3e1da;
+  --accent:#5b21b6; --accent-soft:#ede9fe; --gold:#f59e0b; --dark:#130b24;
+  --r:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(247,246,242,.85);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--surface)}
+
+.navbtns{display:flex;gap:8px}.navcv{padding:12px 16px}
+/* hero */
+.hero{padding:88px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:7px 14px;border-radius:999px;margin-bottom:28px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(91,33,182,.18)}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(46px,7vw,92px);line-height:.98;letter-spacing:-.02em}
+h1 em{color:var(--accent)}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:560px;margin:26px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.portrait{position:relative;justify-self:center}
+.portrait .ph{width:min(320px,72vw);aspect-ratio:1;border-radius:50%;border:10px solid #fff;box-shadow:0 30px 60px rgba(91,33,182,.18);overflow:hidden;background:linear-gradient(160deg,#6d28d9,#2e1065)}
+.portrait .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(20,22,26,.08);font-size:13px;line-height:1.3}
+.badge b{display:block;font-size:22px;letter-spacing:-.02em}
+.badge.b1{left:-34px;bottom:56px}
+.badge.b2{right:-26px;top:40px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:30px 24px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:48px;line-height:1;display:block}
+.stat span{color:var(--muted);font-size:14px}
+
+/* sections */
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.head .num{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(36px,4.6vw,58px);line-height:1.02;letter-spacing:-.015em;max-width:640px}
+.head p{color:var(--muted);max-width:400px}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{font-size:18px;color:#2c3038;margin-bottom:18px}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.skill h3{font-size:15px;margin-bottom:10px}
+.skill ul{list-style:none;color:var(--muted);font-size:14px;line-height:1.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+
+/* videos */
+.dark{background:var(--dark);color:#f2f3f5}
+.dark .head p,.dark .vmeta span{color:#b8b0cc}
+.dark .head .num{color:#c4b5fd}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.reel{cursor:pointer}
+.reel .frame{position:relative;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:#22113e}
+.reel img,.reel video{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.reel:hover img{transform:scale(1.04)}
+.play{position:absolute;inset:auto auto 16px 16px;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 4px 14px rgba(15,18,24,.25);display:grid;place-items:center;transition:transform .2s}
+.reel:hover .play{transform:scale(1.08)}
+.play svg{margin-left:3px}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(34,17,62,.8);color:#fff;backdrop-filter:blur(6px)}
+.vmeta{padding:14px 4px 0}
+.vmeta b{display:block;font-weight:600}
+.vmeta span{font-size:14px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.thumbs img{border-radius:12px;cursor:zoom-in;transition:transform .3s}
+.thumbs img:hover{transform:translateY(-4px)}
+.sub{font-size:14px;color:#b8b0cc;margin:56px 0 0;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.sub+.thumbs{margin-top:16px}
+
+/* motion intro */
+.mintro{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:56px}
+.mbox{border:1px solid rgba(167,139,250,.28);border-radius:var(--r);padding:28px;background:linear-gradient(145deg,#241242,#1b0d33)}
+.mbox h3{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c4b5fd;margin-bottom:14px}
+.mbox ul{list-style:none;display:grid;gap:10px}
+.mbox li{padding-left:22px;position:relative;color:#e5e0f2}
+.mbox li:before{content:"";position:absolute;left:0;top:12px;width:10px;height:2px;background:#c4b5fd}
+.mbox p{color:#e5e0f2;font-size:17px;line-height:1.7}
+/* case studies */
+.cases{display:grid;gap:22px}
+.case{display:grid;grid-template-columns:260px 1fr;gap:32px;border:1px solid rgba(167,139,250,.28);border-radius:22px;padding:24px;background:linear-gradient(145deg,#241242,#1b0d33)}
+.case .cv{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;cursor:pointer;background:#2a1650}
+.case .cv img{width:100%;height:100%;object-fit:cover}
+.case h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:36px;line-height:1.05;margin:6px 0 18px}
+.case .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#c4b5fd}
+.case dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;font-size:15px}
+.case dt{color:#b8b0cc;font-weight:600}
+.case dd{color:#ede9fe}
+.case .btn{margin-top:22px;background:#fff;color:var(--ink);border:0;cursor:pointer;font-family:inherit}
+.case .btn:hover{background:#6d28d9;color:#fff}
+/* making-of */
+.making{margin-top:22px;border-top:1px solid rgba(167,139,250,.24);padding-top:22px}
+.making h4{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c4b5fd;margin-bottom:14px}
+.msteps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mstep{background:#180c2e;border:1px solid rgba(167,139,250,.24);border-radius:14px;padding:14px}
+.mstep b{display:block;font-size:14px;color:#fff;margin-bottom:4px}
+.mstep span{font-size:13px;color:#c4bdd6;line-height:1.5;display:block}
+.board{margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid rgba(167,139,250,.28);background:#fff;cursor:zoom-in}
+.board img{width:100%;display:block}
+.board-cap{font-size:12px;color:#b8b0cc;margin-top:8px}
+@media (max-width:960px){.msteps{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.msteps{grid-template-columns:1fr}}
+/* strategies */
+.strat{display:flex;align-items:baseline;gap:14px;margin:36px 0 2px;flex-wrap:wrap}
+.strat:first-child{margin-top:0}
+.strat b{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c4b5fd}
+.strat h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:30px;color:#fff;line-height:1.1}
+.strat p{width:100%;color:#b8b0cc;font-size:15px;max-width:760px}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mini{display:grid;grid-template-columns:150px 1fr;gap:20px;border:1px solid rgba(167,139,250,.28);border-radius:22px;padding:18px;background:linear-gradient(145deg,#241242,#1b0d33)}
+.mini .cv{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;cursor:pointer;background:#2a1650}
+.mini .cv img{width:100%;height:100%;object-fit:cover}
+.mini .cv .play{width:40px;height:40px;left:10px;bottom:10px}
+.mini .kicker{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#c4b5fd}
+.mini h4{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:26px;line-height:1.1;margin:6px 0 10px;color:#fff}
+.mini p{font-size:14px;color:#d6d0e6;margin-bottom:8px}
+.mini .tag{position:static;display:inline-block;background:rgba(167,139,250,.18);color:#ddd6fe;backdrop-filter:none;margin:2px 4px 0 0}
+@media (max-width:960px){.minis{grid-template-columns:1fr}}
+@media (max-width:600px){.mini{grid-template-columns:110px 1fr;gap:14px;padding:14px}.mini h4{font-size:22px}}
+/* concepts */
+.concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.concept{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.concept .cn{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.concept h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:30px;line-height:1.08;margin:10px 0 12px}
+.concept .brandtag{display:inline-block;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-bottom:6px;align-self:flex-start}
+.concept h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px}
+.concept p{font-size:15px;color:#3a3f48}
+.concept blockquote{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);font-family:"Instrument Serif",Georgia,serif;font-size:24px;line-height:1.2;font-style:italic;color:var(--accent)}
+.concept .hookwrap{margin-top:auto;padding-top:22px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.step{border-top:2px solid var(--ink);padding-top:16px}
+.step b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:44px;line-height:1;display:block;color:var(--accent)}
+.step h3{font-size:17px;margin:10px 0 6px}
+.step p{font-size:14px;color:var(--muted)}
+.thinking{margin-top:72px;display:grid;grid-template-columns:1fr 1.3fr;gap:48px;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:48px}
+.thinking h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(32px,3.6vw,46px);line-height:1.05}
+.thinking p{font-size:17px;color:#2c3038;margin-bottom:16px}
+.thinking p:last-child{margin-bottom:0;font-weight:600;color:var(--ink)}
+
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;color:var(--muted)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.masonry{columns:4 240px;column-gap:16px}
+.masonry figure{break-inside:avoid;margin-bottom:16px;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--surface);border:1px solid var(--line)}
+.masonry figure img{width:100%;transition:transform .4s}
+.masonry figure:hover img{transform:scale(1.03)}
+.masonry figure.hide{display:none}
+
+/* work */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .media{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--line)}
+.card .media img{width:100%;height:220px;object-fit:cover;cursor:zoom-in}
+.card .media img:only-child{grid-column:span 2;height:300px}
+.card .body{padding:26px}
+.card .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.card h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:30px;line-height:1.1;margin:8px 0 10px}
+.card p{color:var(--muted);font-size:15px}
+.brands{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.brand{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.brand b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:40px;line-height:1;display:block}
+.brand h4{font-size:14px;margin:6px 0 6px}
+.brand p{font-size:13px;color:var(--muted)}
+
+/* timeline */
+.tl{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px 1fr 1.3fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row .when{color:var(--muted);font-size:14px;padding-top:4px}
+.row h3{font-size:19px;font-weight:600;line-height:1.3}
+.row h3 small{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:4px}
+.row p{color:#3a3f48;font-size:15px}
+.row.lead{background:linear-gradient(90deg,var(--accent-soft),transparent);margin:0 -24px;padding:28px 24px;border-radius:14px}
+
+/* certs */
+.certs{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f1f0eb;padding:14px;cursor:zoom-in}
+.cert div{padding:16px 18px}
+.cert b{display:block;font-size:15px}
+.cert span{font-size:13px;color:var(--muted)}
+.cert.tall{grid-row:span 2}
+.cert.tall img{aspect-ratio:auto;height:calc(100% - 74px);object-fit:cover;padding:0}
+
+/* showreel */
+.reel-wrap{margin-top:8px;margin-bottom:8px}
+.sreel{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#0f1218;cursor:pointer;box-shadow:0 30px 70px rgba(20,22,26,.18)}
+.sreel img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sreel:hover img{transform:scale(1.02)}
+.sreel .bigplay{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);font-weight:600;padding:16px 26px 16px 20px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.sreel .bigplay i{width:34px;height:34px;border-radius:50%;background:var(--accent);display:grid;place-items:center}
+.sreel .lab{position:absolute;left:20px;bottom:18px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+@media (max-width:600px){.sreel{border-radius:16px}.sreel .bigplay{padding:12px 18px 12px 14px;font-size:14px}}
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.svc:hover{transform:translateY(-4px);border-color:var(--accent)}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center;margin-bottom:16px}
+.svc .ic svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:18px;margin-bottom:6px}
+.svc p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.svc .proof{margin-top:auto;font-size:13px;font-weight:600;color:var(--accent)}
+.svc.all{background:var(--ink);color:#fff;border-color:var(--ink)}
+.svc.all p{color:#c4c8d0}.svc.all .proof{color:#7ea2ff}
+.svc.all .ic{background:rgba(126,162,255,.15)}.svc.all .ic svg{stroke:#7ea2ff}
+@media (max-width:960px){.svcs{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svcs{grid-template-columns:1fr}}
+/* results */
+.rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.rstat{background:var(--ink);color:#fff;border-radius:20px;padding:24px}
+.rstat b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:40px;line-height:1;display:block}
+.rstat b i{font-style:normal;color:#7ea2ff}
+.rstat span{display:block;margin-top:10px;font-size:14px;color:#c4c8d0}
+.rcases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rcase{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.rcase img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;cursor:zoom-in;border-bottom:1px solid var(--line);background:#fff}
+.rcase.wide{grid-column:span 2}
+.rcase.wide img{aspect-ratio:16/9;object-fit:contain;background:#f1f0eb}
+.rcase.full{grid-column:1/-1}
+.rcase.full img{aspect-ratio:21/8}
+.rcase div{padding:20px 22px 24px}
+.rcase .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.rcase h3{font-size:19px;margin:6px 0 6px;line-height:1.3}
+.rcase p{font-size:15px;color:var(--muted)}
+@media (max-width:960px){.rstats{grid-template-columns:1fr 1fr}.rcases{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.rcases{grid-template-columns:1fr}.rcase.wide{grid-column:auto}.rstat b{font-size:32px}.rstat{padding:18px}}
+/* testimonials */
+.tgrid{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center}
+.tvid{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;cursor:pointer;background:#1b1f27}
+.tvid img{width:100%;height:100%;object-fit:cover}
+.tquote{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:40px}
+.tquote .mark{font-family:"Instrument Serif",Georgia,serif;font-size:90px;line-height:.6;color:var(--accent);display:block;height:40px}
+.tquote p{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(26px,2.6vw,36px);line-height:1.2;margin:10px 0 22px}
+.tquote span{color:var(--muted);font-size:14px}
+.tquote em{color:var(--accent)}
+.tsub{color:#3a3f48;font-size:17px;margin-bottom:22px}
+.tquote span b{color:var(--ink)}
+.recs{columns:3 280px;column-gap:20px;margin-top:56px}
+.rec{break-inside:avoid;margin-bottom:20px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.rec.big{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rec.big p{color:#e8eaee;font-size:18px}
+.rec .stars{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.rec.big .stars{color:#7ea2ff}
+.rec p{font-size:16px;color:#2c3038;line-height:1.6}
+.rec p mark{background:var(--accent-soft);color:var(--accent);padding:0 3px;border-radius:4px}
+.rec.big p mark{background:rgba(126,162,255,.18);color:#a9c1ff}
+.rec .who{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:var(--muted)}
+.rec.big .who{color:#9aa1ae}
+.rec .who b{display:block;color:var(--ink);font-size:15px}
+.rec.big .who b{color:#fff}
+.rec .av{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
+.recs-head{display:flex;align-items:center;gap:10px;margin-top:56px;font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.recs-head+.recs{margin-top:16px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.rcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:16px;display:flex;flex-direction:column}
+.rcard .tvid{border-radius:14px;aspect-ratio:4/5}
+.rcard blockquote{font-family:"Instrument Serif",Georgia,serif;font-size:26px;line-height:1.15;margin:18px 4px 10px;color:var(--accent)}
+.rcard p{font-size:15px;color:#3a3f48;margin:0 4px 16px}
+.rcard figcaption{margin:auto 4px 4px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.rcard figcaption b{display:block;color:var(--ink);font-size:15px}
+@media (max-width:960px){.rgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.tgrid{grid-template-columns:1fr}.tgrid .tvid{max-width:280px}.tquote{padding:26px}.rgrid{grid-template-columns:1fr}}
+/* contact */
+.contact{background:var(--accent);color:#fff;border-radius:32px;padding:72px 56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.contact h2{color:#fff;font-size:clamp(40px,5.4vw,72px)}
+.contact .btn{background:#fff;color:var(--ink)}
+.contact .btn:hover{background:var(--ink);color:#fff}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.contact ul{list-style:none;display:grid;gap:12px;font-size:16px}
+.contact li span{display:block;font-size:12px;opacity:.7;text-transform:uppercase;letter-spacing:.08em}
+footer{padding:0 0 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,12,16,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}
+.lb img,.lb video{max-width:100%;max-height:88vh;border-radius:14px}
+.lb video{max-height:86vh}
+.lb .film{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%}
+.lb .fmt{display:flex;gap:6px;background:rgba(255,255,255,.1);padding:4px;border-radius:999px}
+.lb .fmt button{font:600 13px Inter,sans-serif;color:#cfd3da;background:transparent;border:0;padding:8px 16px;border-radius:999px;cursor:pointer}
+.lb .fmt button.on{background:#fff;color:#14161a}
+.lb .film video.w{width:min(1100px,92vw);max-height:78vh}
+.lb .film video.t{max-height:78vh}
+.lb .x{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .hero-grid,.about,.contact{grid-template-columns:1fr}
+  .portrait{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .reels{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .mintro,.thinking{grid-template-columns:1fr}
+  .case{grid-template-columns:1fr}.case .cv{max-width:240px}
+  .concepts{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr);gap:28px 16px}
+  .brands{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:1fr;gap:8px}
+  .certs{grid-template-columns:1fr 1fr}
+  .cert.tall{grid-row:auto;grid-column:span 2}
+  .cert.tall img{height:auto;aspect-ratio:4/3}
+  .links{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 56px}
+  section{padding:72px 0}
+  .reels{grid-template-columns:1fr 1fr;gap:12px}
+  .play{width:40px;height:40px;left:10px;bottom:10px}
+  .vmeta b{font-size:14px}.vmeta span{font-size:12px}
+  .thumbs{grid-template-columns:1fr 1fr}
+  .skills{grid-template-columns:1fr}
+  .masonry{columns:2;column-gap:10px}.masonry figure{margin-bottom:10px}
+  .card .media img{height:160px}
+  .card .media img:only-child{height:220px}
+  .badge.b1{left:-8px}.badge.b2{right:-8px}
+  .contact{padding:44px 24px;border-radius:24px}
+  .row.lead{margin:0 -16px;padding:24px 16px}
+  .stat{padding:22px 16px}.stat b{font-size:38px}
+  .case{padding:16px;gap:20px}.case h3{font-size:30px}
+  .case dl{grid-template-columns:1fr;gap:2px}.case dd{margin-bottom:10px}
+  .thinking{padding:28px 20px;gap:20px;margin-top:56px}
+  .mbox{padding:22px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="logo">Aisha Siddika Mim<span>.</span></a>
+  <div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#results">Results</a><a href="#videos">Videos</a><a href="#work">Work</a><a href="#about">About</a></div>
+  <div class="navbtns"><a href="assets/Aisha-Siddika-Mim-CV.pdf" class="btn ghost navcv" download>CV</a><a href="#contact" class="btn">Let's talk</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow"><i></i>Available for remote work · GMT+6</div>
+    <h1>One person. Your whole <em>online growth</em>, handled.</h1>
+    <p class="lede">I'm Aisha, a Growth Partner &amp; AI Video Producer. Social media, ads, YouTube, AI videos, email and websites: instead of hiring five freelancers, work with one person who connects it all. 40+ brands grown so far.</p>
+    <div class="cta"><a href="#showreel" class="btn">Watch showreel ▶</a><a href="assets/Aisha-Siddika-Mim-CV.pdf" class="btn ghost" download>Download CV ↓</a><a href="#contact" class="btn ghost">Get in touch</a></div>
+  </div>
+  <div class="portrait">
+    <div class="ph"><img src="assets/img/me.webp" alt="Aisha Siddika Mim"></div>
+    <div class="badge b1"><b>7</b>services, one partner</div>
+    <div class="badge b2"><b>40+</b>brands grown</div>
+  </div>
+</div></header>
+
+<div class="wrap reel-wrap"><div class="sreel reveal" id="showreel"><img src="assets/video/showreel.webp" alt="Showreel 2026" loading="lazy"><span class="bigplay"><i><svg width="14" height="14" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></i>Play showreel · 36s</span><span class="lab">Showreel 2026</span></div></div>
+<div class="wrap"><div class="stats reveal">
+  <div class="stat"><b>40+</b><span>brands, SaaS and communities</span></div>
+  <div class="stat"><b>5+</b><span>SaaS products scaled</span></div>
+  <div class="stat"><b>9+</b><span>founders' personal brands</span></div>
+  <div class="stat"><b>7×</b><span>Google certifications</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head reveal"><div><div class="num">01 · Services</div><h2>Everything your brand needs to grow online.</h2></div><p>Pick one service or hand me the whole thing. Every card links to real proof further down the page.</p></div>
+  <div class="svcs">
+    <a class="svc reveal" href="#results"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Social media management</h3><p>Page setup, content calendars, posting and community replies on Facebook, Instagram, LinkedIn and more.</p><span class="proof">Page growth: 73 to 1.2K likes &rarr;</span></a>
+    <a class="svc reveal" href="#results"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Paid ads</h3><p>Meta and Google Ads campaigns built for sales and leads, with tracking set up properly.</p><span class="proof">1,915 leads at $0.08 &rarr;</span></a>
+    <a class="svc reveal" href="#results"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></span><h3>YouTube SEO &amp; growth</h3><p>Titles, descriptions, tags and thumbnails that help videos get found and watched.</p><span class="proof">SEO score 0 to 100 &rarr;</span></a>
+    <a class="svc reveal" href="#videos"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/></svg></span><h3>AI motion videos</h3><p>Scripted, voiced explainer and promo videos made with AI, in Bangla and English.</p><span class="proof">20+ films for TalkFuze &rarr;</span></a>
+    <a class="svc reveal" href="#contact"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><h3>Email marketing</h3><p>Cold outreach and follow-up sequences, lead lists, and the DNS setup that keeps emails out of spam.</p><span class="proof">SPF, DKIM &amp; DMARC setup &rarr;</span></a>
+    <a class="svc reveal" href="#top"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span><h3>Websites &amp; landing pages</h3><p>Fast, clean websites and landing pages, built with AI tools and ready to publish.</p><span class="proof">This site is one &rarr;</span></a>
+    <a class="svc reveal" href="#experience"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0-8.5-6"/><path d="M3 21l1.5-6 5 1.5"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></span><h3>Customer support setup</h3><p>Inbox and ticket workflows, reply templates and response-time targets, so no customer waits.</p><span class="proof">100% first response SLA &rarr;</span></a>
+    <a class="svc all reveal" href="#contact"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>All of it, together</h3><p>One partner who plans and runs your growth across every channel, so nothing falls between freelancers.</p><span class="proof">Let&rsquo;s talk &rarr;</span></a>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="head reveal"><div><div class="num">02 · Client reviews</div><h2>What clients say.</h2></div><p>Unscripted video reviews from clients I've worked with. Tap any video to hear it in their own words.</p></div>
+  <div class="tgrid">
+    <div class="tvid reveal" data-v="review-ali"><img src="assets/video/review-ali.webp" alt="Video review by Muhammad Ali" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+    <div class="tquote reveal"><span class="mark">&ldquo;</span><p>Recently she worked with my YouTube video, and that video is ranked on YouTube in the <em>first position</em>.</p>
+      <div class="tsub">&ldquo;She&rsquo;s very dedicated, she&rsquo;s very honest in her work and duty. I highly recommend her for everyone.&rdquo;</div>
+      <span><b>Muhammad Ali</b> · CEO, Aliwave Digital Solution · Bangladesh</span></div>
+  </div>
+  <div class="rgrid">
+    <figure class="rcard reveal"><div class="tvid" data-v="review-youtube"><img src="assets/video/review-youtube.webp" alt="Video review by Crystal Pattio" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <blockquote>&ldquo;My YouTube channel is flawless thanks to Aisha.&rdquo;</blockquote><p>She&rsquo;s very patient, and she considers your feedback. She will get the job done.</p><figcaption><b>Crystal Pattio</b>YouTube creator · USA</figcaption></figure>
+    <figure class="rcard reveal"><div class="tvid" data-v="review-client1"><img src="assets/video/review-client1.webp" alt="Video review by Sil Figures" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <blockquote>&ldquo;You&rsquo;ll love working with her.&rdquo;</blockquote><p>She&rsquo;s a really great person to work with. She immediately responds. I really recommend her.</p><figcaption><b>Sil Figures</b>Client · Portugal</figcaption></figure>
+    <figure class="rcard reveal"><div class="tvid" data-v="review-fanpage"><img src="assets/video/review-fanpage.webp" alt="Video review by Batiste Agnes" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <blockquote>&ldquo;I would recommend her.&rdquo;</blockquote><p>She is the administrator of my official fan page. For any of your advertising and marketing needs, contact Aisha.</p><figcaption><b>Batiste Agnes</b>Official fan page owner · USA</figcaption></figure>
+  </div>
+  <div class="recs-head reveal">Written recommendations · Facebook</div>
+  <div class="recs">
+    <div class="rec big reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;I can confidently say she is <mark>one of the most reliable and skilled professionals I&rsquo;ve ever worked with</mark>. Her dedication, clear communication, and creative approach have truly made a difference in my brand&rsquo;s growth. From managing social media to guiding me through digital strategies, she consistently delivers beyond expectations.&rdquo;</p><div class="who"><span class="av">K</span><div><b>Kamrul Hasan</b>Founder branding client · June 2025</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Exceptional Google Ads expertise! <mark>Increased visibility and conversions significantly.</mark> Results-driven, highly recommend!&rdquo;</p><div class="who"><span class="av">D</span><div><b>Design Port BD</b>Agency · February 2024</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Top-tier expertise in Google Ads! <mark>Exceptional ROI</mark>, insightful strategy &amp; outstanding result. Highly recommended.&rdquo;</p><div class="who"><span class="av">N</span><div><b>Mis Nurjahan</b>Client · February 2024</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Outstanding Google Ads expert! Precision targeting, boosted ROI, and insightful strategies. <mark>A game-changer for online visibility.</mark>&rdquo;</p><div class="who"><span class="av">H</span><div><b>Health and Wellness with Plant Products</b>Business page · February 2024</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Big shout out to the best person I met in here. If you want a page, <mark>I prefer you to make contact with her</mark>.&rdquo;</p><div class="who"><span class="av">S</span><div><b>Sil Figures</b>Client · Portugal · March 2024</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Her expertise in social media marketing, creativity, and engaging posts are truly inspiring. <mark>If you&rsquo;re looking to grow your brand or need expert guidance, I highly recommend hiring her!</mark>&rdquo;</p><div class="who"><span class="av">স</span><div><b>সুস্থ হও</b>Page · March 2025</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Aisha is <mark>a very skilled digital marketer</mark>. I will work with her again.&rdquo;</p><div class="who"><span class="av">J</span><div><b>Jabu N Ngwenya</b>Client · December 2022</div></div></div>
+    <div class="rec reveal"><div class="stars">Recommends Aisha · Facebook</div><p>&ldquo;Professional, dedicated &amp; <mark>I highly recommend her</mark>.&rdquo;</p><div class="who"><span class="av">প</span><div><b>পরিপূরক</b>Page · May 2023</div></div></div>
+  </div>
+</div></section>
+
+<section id="results" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">03 · Results</div><h2>Before and after, in real numbers.</h2></div><p>Screenshots straight from the dashboards: YouTube Studio with vidIQ, Facebook pages and Meta Ads Manager. Tap any image to see it full size.</p></div>
+  <div class="rstats">
+    <div class="rstat reveal"><b>0 <i>&rarr;</i> 100</b><span>vidIQ SEO score on a client video</span></div>
+    <div class="rstat reveal"><b>73 <i>&rarr;</i> 1.2K</b><span>Facebook page likes, followers 1.3K &rarr; 2.5K</span></div>
+    <div class="rstat reveal"><b>1,915</b><span>Messenger leads from one campaign, $0.08 each</span></div>
+    <div class="rstat reveal"><b>127.7K</b><span>views and +383 subscribers on one optimized video</span></div>
+  </div>
+  <div class="rcases">
+    <article class="rcase reveal"><img src="assets/img/r-seo-100.webp" alt="vidIQ SEO score before 0 and after 100" loading="lazy"><div><div class="kicker">YouTube SEO</div><h3>SEO score from 0 to 100</h3><p>Rewrote the title, description and tags of a client&rsquo;s intro video until every vidIQ check passed.</p></div></article>
+    <article class="rcase reveal"><img src="assets/img/r-seo-crystal.webp" alt="Cooking with Crystal video SEO before and after" loading="lazy"><div><div class="kicker">YouTube SEO · USA</div><h3>Cooking with Crystal</h3><p>Optimized recipe videos for a US cooking channel: actionable SEO score from 0/50 to 50/50 on every video.</p></div></article>
+    <article class="rcase reveal"><img src="assets/img/r-seo-aliwave.webp" alt="Aliwave Digital Solution video SEO before and after" loading="lazy"><div><div class="kicker">YouTube SEO · Bangladesh</div><h3>Aliwave Digital Solution</h3><p>Google Ads tutorial videos taken from 0/50 to 50/50. The client says one now ranks in the first position.</p></div></article>
+    <article class="rcase wide reveal"><img src="assets/img/r-views.webp" alt="Video with 127,716 views after optimization" loading="lazy"><div><div class="kicker">YouTube growth</div><h3>127.7K views on one optimized video</h3><p>A well-optimized video keeps bringing views from YouTube search: 789.8 watch hours, +383 subscribers and $777 in estimated revenue.</p></div></article>
+    <article class="rcase reveal"><img src="assets/img/r-fb-page.webp" alt="Facebook page likes before and after" loading="lazy"><div><div class="kicker">Facebook page growth</div><h3>73 to 1.2K page likes</h3><p>Grew a digital creator&rsquo;s page with consistent content and setup: followers almost doubled, from 1.3K to 2.5K.</p></div></article>
+    <article class="rcase wide full reveal"><img src="assets/img/r-ads.webp" alt="Meta Ads Manager campaign results" loading="lazy"><div><div class="kicker">Meta Ads · E-commerce</div><h3>Low-cost sales and leads</h3><p>Campaigns for online shops: 1,915 messaging conversations at $0.08 each, 99 website purchases at $0.50 each, and 290 conversations for $24.68 in spend. Client names hidden.</p></div></article>
+  </div>
+</div></section>
+
+<section id="videos" class="dark"><div class="wrap">
+  <div class="head reveal"><div><div class="num">04 · AI-powered motion video production</div><h2>Marketing videos made with AI, built around one clear message.</h2></div><p>I create marketing and promotional videos using AI-powered tools, combining creative concepts, visual storytelling, voiceovers, scene composition, transitions and sound design.</p></div>
+  <div class="mintro">
+    <div class="mbox reveal"><h3>What I work on</h3><ul>
+      <li>Marketing and promotional video concepts</li>
+      <li>AI-assisted video production</li>
+      <li>Script and visual storytelling</li>
+      <li>Voiceover and scene synchronization</li>
+      <li>Transitions, sound effects and visual composition</li>
+      <li>Creative variations and iterative improvements</li>
+      <li>Workflow optimization using AI tools</li>
+    </ul></div>
+    <div class="mbox reveal"><h3>My approach</h3>
+      <p>My workflow turns marketing objectives into engaging video content while keeping the brand consistent and the message clear.</p>
+      <p style="margin-top:16px">Before production I make sure I understand the purpose of each video, so the visuals, narration and message work together to communicate one idea.</p>
+    </div>
+  </div>
+  <div class="sub reveal" style="margin-top:0">Selected projects, by strategy</div>
+  <div class="strat reveal"><b>Strategy 01</b><h3>Recreate what already works</h3><p>Study a high-performing ad frame by frame, keep its mechanism, and rebuild it with our own product, story and market.</p></div>
+  <div class="cases" style="margin-top:16px">
+    <article class="case feature reveal">
+      <div class="cv" data-v="silence"><img src="assets/video/silence.webp" alt="Silence Is Expensive" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <div><div class="kicker">TalkFuze · English · Latest film</div><h3>Silence Is Expensive</h3><dl>
+        <dt>Objective</dt><dd>Show small businesses abroad that a slow reply costs real money, and that TalkFuze answers in seconds.</dd>
+        <dt>Creative concept</dt><dd>A customer asks about a necklace and waits. Every minute of silence builds a picture of what is lost: the sale, the trust, the next order. Then the same chat, answered in seconds, ends in an order. The last word, &ldquo;revenue&rdquo;, turns into the TalkFuze icon.</dd>
+        <dt>My contribution</dt><dd>Chose the reference reel and the direction, approved the script, and reviewed the film before release.</dd>
+        <dt>Key learning</dt><dd>Recreating what already works, with your own product and story, is faster and stronger than starting from a blank page.</dd>
+      </dl><button class="btn" data-v="silence">Watch the video &#9654;</button></div>
+      <div class="making" style="grid-column:1/-1"><h4>How this film was made</h4><div class="msteps"><div class="mstep"><b>1 · Study the reference</b><span>Took a top-performing reel and studied it frame by frame. Kept its mechanism (one accent colour, words on their spoken word, a diagram that builds), not its content.</span></div><div class="mstep"><b>2 · Script for the market</b><span>Wrote a 30-second script for small businesses abroad: no local references, and every product claim checked against the real product.</span></div><div class="mstep"><b>3 · Pick the voice by data</b><span>Generated two AI voice takes and kept the one with more natural range; a speech-to-text check confirmed every word.</span></div><div class="mstep"><b>4 · Sync every word</b><span>Each on-screen word appears on its spoken word, timed to the real sound within about a tenth of a second.</span></div><div class="mstep"><b>5 · Rebuild real screens</b><span>The Messenger chat is rebuilt from the real app&rsquo;s screens, so it looks exactly like the phone in the viewer&rsquo;s hand.</span></div><div class="mstep"><b>6 · No repeated transition</b><span>Every scene change uses a different transition (push-through, carry, whip, fold, box morph and more), each chosen by what the scene means.</span></div><div class="mstep"><b>7 · Sound design</b><span>Music beats land on the key lines; every visible action gets its own different sound effect, mixed to streaming loudness.</span></div><div class="mstep"><b>8 · Check before sending</b><span>Automated checks for text overlap, safe areas, frozen frames and frame jumps, then a full self-review before the client saw it.</span></div></div>
+        <div class="board"><img src="assets/img/silence-board.webp" alt="Storyboard of Silence Is Expensive, frame by frame" loading="lazy"></div>
+        <div class="board-cap">Ten frames from the final film, one every three seconds.</div></div>
+    </article>
+      </div>
+  <div class="minis" style="margin-top:22px">
+      <article class="mini reveal"><div class="cv" data-v="bn-silence"><img src="assets/video/bn-silence.webp" alt="Silence Is Expensive, in Bangla" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla</div><h4>Silence Is Expensive, in Bangla</h4><p>Not a translation: rebuilt for a Bangladeshi shop owner, with real 1,000-taka notes, a local wall calendar and three unanswered Messenger messages.</p><p><b style="color:#fff">12 versions.</b> Each review round fixed one thing: real money instead of icons, every title its own entrance, night and day scenes, smoother music.</p><div><span class="tag">Localised</span><span class="tag">12 review rounds</span><span class="tag">69 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-oneplace"><img src="assets/video/bn-oneplace.webp" alt="One Place" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Brand film</div><h4>One Place</h4><p>A big-tech brand film recreated beat by beat for TalkFuze: six app icons in their own colours merge into one ring that becomes the logo, then the real inbox, order panel and dashboard.</p><p><b style="color:#fff">7 review rounds.</b> Faster joins, real Messenger screens, props that leave once their job is done.</p><div><span class="tag">Brand manifesto</span><span class="tag">Recreated reference</span><span class="tag">134 sound cues</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-sellsmart"><img src="assets/video/bn-sellsmart.webp" alt="Sell Smart" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Product launch</div><h4>Sell Smart</h4><p>A SaaS launch explainer recreated beat by beat: tiny lines built word by word, a glass capsule that turns into a live counter, a phone that grows out of the brand name. Every screen is the real TalkFuze mobile app, every colour the TalkFuze brand.</p><p><b style="color:#fff">8 versions.</b> Brand colours only, the phone reveal matched to the reference side by side, a real Steadfast rider and a real stressed seller instead of drawn icons, three voice takes.</p><div><span class="tag">Recreated reference</span><span class="tag">Real mobile app UI</span><span class="tag">88 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-launch"><img src="assets/video/bn-launch.webp" alt="Launch Film" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Launch film</div><h4>Launch Film</h4><p>A startup launch film recreated second by second, music only: glowing words on a living blue light, the logo on the beat, then the real TalkFuze app in a phone. A two-word note becomes a full AI reply, the order fills itself from the chat and a risky customer is flagged.</p><p><b style="color:#fff">6 review rounds.</b> Matched to the reference side by side: type size, the moving background, the phone mockup, the grid that hugs the label.</p><div><span class="tag">Recreated reference</span><span class="tag">Real app in a phone</span><span class="tag">57 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-nobodywaits"><img src="assets/video/bn-nobodywaits.webp" alt="Nobody Waits" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Product promo</div><h4>Nobody Waits</h4><p>A SaaS promo recreated beat by beat: a customer&rsquo;s Messenger voice message plays with a live waveform while her words float on screen, the AI reply is written into the same glass pill, then the real inbox resolves five channels live and flags one risky order.</p><p><b style="color:#fff">4 review rounds.</b> Brand colours only, the moving light measured against the reference, the customer&rsquo;s message turned into a real voice message, my own voice take.</p><div><span class="tag">Recreated reference</span><span class="tag">Live inbox UI</span><span class="tag">21 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-iconlaunch"><img src="assets/video/bn-iconlaunch.webp" alt="Icon Launch" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Launch film</div><h4>Icon Launch</h4><p>An icon library launch film recreated beat by beat, music only: letters riding in on an arc, a wall of the app&rsquo;s own icons, a 3D stack of real feature names, the real composer toolbar, every channel in one inbox, then the locked end card.</p><p><b style="color:#fff">4 review rounds.</b> The moving light measured against the reference (a 4 second loop), brand colours only, spacing fixed for 9:16, my own wording for the Bangla lines.</p><div><span class="tag">Recreated reference</span><span class="tag">Real app UI</span><span class="tag">57 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-everychat"><img src="assets/video/bn-everychat.webp" alt="Every Chat" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Launch film</div><h4>Every Chat</h4><p>An icon-library launch film recreated beat by beat, music only: a sliding wall of icons behind a live counter, the real TalkFuze inbox sorting itself in waves, seven features ticking in beside an orbiting logo, the website chat widget, one line of install code, an AI draft sent, real integration logos and a board of customer ratings.</p><p><b style="color:#fff">3 review rounds.</b> Brand colours only, the inbox rebuilt from the live app, and the background icon wall measured against the reference so it keeps moving.</p><div><span class="tag">Recreated reference</span><span class="tag">Live inbox UI</span><span class="tag">54 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-writeonce"><img src="assets/video/bn-writeonce.webp" alt="Write It Once" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Product promo</div><h4>Write It Once</h4><p>A developer-tool launch film recreated beat by beat: the same question lands in four chats, the same reply is typed by hand four times in the real inbox, then one Knowledge Base answer replies to all four, a counter fills, a night chart shows 9 AM by hand against 3 AM with TalkFuze, and a cursor clicks each channel in a glowing orbit.</p><p><b style="color:#fff">2 review rounds.</b> A side-by-side video against the reference showed why our screens felt flatter (no dot grid, a thin orbit, no click glow, a small chart); each was rebuilt. Brand colours only, my own voice take.</p><div><span class="tag">Recreated reference</span><span class="tag">Live inbox UI</span><span class="tag">64 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-notereply"><img src="assets/video/bn-notereply.webp" alt="Note to Reply" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Product promo</div><h4>Note to Reply</h4><p>An AI image-tool concept promo recreated beat by beat: a short note typed into the real TalkFuze composer on a black and white meadow, the AI writing the full reply phrase by phrase, customers&rsquo; Messenger chats swapping on the beat with their product photos as image messages, a reply turned into English with a scanner line, and three note loops that end in an order and a booked parcel.</p><p><b style="color:#fff">5 versions.</b> A side-by-side video against the reference: a real meadow photo instead of a flat drawing, brand colours only (the product photos recoloured), product photos as messages inside the chat rather than the chat&rsquo;s background, the note typed at the bottom of the chat where people really type, my own voice placed on the reference&rsquo;s voice timing.</p><div><span class="tag">Recreated reference</span><span class="tag">Real app UI</span><span class="tag">69 unique sounds</span></div></div></article>
+      <article class="mini reveal"><div class="cv" data-v="bn-showreel"><img src="assets/video/bn-showreel.webp" alt="Feature Showreel" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+        <div><div class="kicker">TalkFuze · Bangla · Showreel</div><h4>Feature Showreel</h4><p>A SaaS agency showreel recreated beat by beat on its own music grid, music only: 25 shots in 34 seconds, every cut on a beat. Letters gather into a word inside corner handles, a note typed huge becomes a full AI reply, a phone spins to Messenger, channels are dragged into one inbox, a voice message turns into an order, and the order, COD risk, courier and dashboard swap in place.</p><p><b style="color:#fff">4 storyboard rounds, 2 versions.</b> The reference&rsquo;s style kept, its colours replaced by the TalkFuze brand, our own Flow-made backgrounds, and a self review that caught a blank frame and a card overlap before she did.</p><div><span class="tag">Recreated reference</span><span class="tag">Real app UI</span><span class="tag">81 unique sounds</span></div></div></article>
+  </div>
+  <div class="strat reveal"><b>Strategy 02</b><h3>The product screen is the hook</h3><p>Open on the exact screen the customer struggles with, so they recognise their own problem in the first two seconds.</p></div>
+  <div class="cases" style="margin-top:16px">
+    <article class="case reveal">
+      <div class="cv" data-v="tf-300-comments"><img src="assets/video/tf-300-comments.webp" alt="Three Hundred Comments" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <div><div class="kicker">TalkFuze · Bangla · 9:16 and 16:9</div><h3>Three Hundred Comments</h3><dl>
+        <dt>Objective</dt><dd>Show how TalkFuze brings every Facebook and Instagram comment into one place, so a shop can see which comments are still waiting for a reply.</dd>
+        <dt>Creative concept</dt><dd>A shop&rsquo;s post gets 300 comments asking the price. Which ones are still unanswered? The product screen itself is the hook, so viewers see their own problem in the first seconds.</dd>
+        <dt>Execution</dt><dd>Developed with AI-assisted production tools, combining the rebuilt TalkFuze interface, voiceover, on-screen text, transitions and sound effects.</dd>
+        <dt>My contribution</dt><dd>Chose and refined the script, recorded the narration with my own AI voice clone, reviewed every cut and approved the final film and thumbnail.</dd>
+        <dt>Key learning</dt><dd>A product-led film works when the real screen carries the story. This was our first TalkFuze film built around a feature instead of a character.</dd>
+      </dl><button class="btn" data-v="tf-300-comments">Watch the video &#9654;</button></div>
+    </article>
+    <article class="case reveal">
+      <div class="cv" data-v="tf-missed-calls"><img src="assets/video/tf-missed-calls.webp" alt="Twenty Two Missed Calls" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <div><div class="kicker">TalkFuze · Bangla · 9:16 and 16:9</div><h3>Twenty Two Missed Calls</h3><dl>
+        <dt>Objective</dt><dd>Promote TalkFuze&rsquo;s WhatsApp missed-call auto reply: when a shop can&rsquo;t pick up, the caller still gets an answer.</dd>
+        <dt>Creative concept</dt><dd>Result first: twenty two calls missed in one day, yet not one customer lost. The viewer wants to know how, and the film shows it.</dd>
+        <dt>Execution</dt><dd>Built with AI-assisted tools: phone and inbox scenes, my voiceover, kinetic text, transitions and a sound on every on-screen action.</dd>
+        <dt>My contribution</dt><dd>Picked the result-first script direction and refined the wording, voiced the narration, and reviewed pacing and sound before approving.</dd>
+        <dt>Key learning</dt><dd>Opening with the outcome hooks faster than opening with the problem. Giving every visible action its own sound makes a film feel finished.</dd>
+      </dl><button class="btn" data-v="tf-missed-calls">Watch the video &#9654;</button></div>
+    </article>
+      </div>
+  <div class="strat reveal"><b>Strategy 03</b><h3>A short story for a global audience</h3><p>One customer, one problem, one turn. Written for the UK and US market, with an English AI voice and checked product facts.</p></div>
+  <div class="cases" style="margin-top:16px">
+    <article class="case reveal">
+      <div class="cv" data-v="two-out-of-five"><img src="assets/video/two-out-of-five.webp" alt="Two Out of Five" loading="lazy"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div>
+      <div><div class="kicker">TalkFuze · English · Version 2</div><h3>Two Out of Five</h3><dl>
+        <dt>Objective</dt><dd>Introduce TalkFuze&rsquo;s customer rating and AI chat agent to small businesses in the UK and US.</dd>
+        <dt>Creative concept</dt><dd>A bike shop&rsquo;s most loyal customer rates the chat 2 out of 5: &ldquo;I asked on Friday night. You answered on Monday.&rdquo; The owner keeps that rating pinned, and it changes how his shop replies.</dd>
+        <dt>Execution</dt><dd>Produced with AI-assisted tools: story scenes, the rebuilt chat and rating screens, an English AI voiceover, transitions and sound design.</dd>
+        <dt>My contribution</dt><dd>Directed the English version for an international audience and approved the story and voice. After reviewing the first cut I asked for a rebuild: the same transition was repeating.</dd>
+        <dt>Key learning</dt><dd>Version 1 used one transition style for all 18 scene changes. Version 2 gives every change its own transition, chosen by meaning (the shop door swings open onto the website). Small craft details are what make a film feel premium.</dd>
+      </dl><button class="btn" data-v="two-out-of-five">Watch the video &#9654;</button></div>
+    </article>
+  </div>
+  <div class="sub reveal">More films · tap to play</div>
+  <div class="reels" id="reels" style="margin-top:16px"></div>
+  <div class="sub reveal">YouTube thumbnails</div>
+  <div class="thumbs reveal">
+    <img src="assets/img/t-19.webp" alt="TalkFuze thumbnail: three hundred comments" loading="lazy">
+    <img src="assets/img/t-23.webp" alt="TalkFuze thumbnail: twenty two missed calls" loading="lazy">
+    <img src="assets/img/t-27.webp" alt="TalkFuze thumbnail: two minute voice" loading="lazy">
+    <img src="assets/img/t-15.webp" alt="TalkFuze thumbnail: same question" loading="lazy">
+    <img src="assets/img/t-17.webp" alt="TalkFuze thumbnail: nobody touched it" loading="lazy">
+    <img src="assets/img/t-29.webp" alt="TalkFuze thumbnail: two words" loading="lazy">
+  </div>
+</div></section>
+
+<section id="design"><div class="wrap">
+  <div class="head reveal"><div><div class="num">05 · Social design</div><h2>A year of Hostnin's feed, one series at a time.</h2></div><p>Monthly creative series, product campaigns and brand ads for Hostnin's Bangla audience.</p></div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">All</button><button data-f="culture">Culture series</button><button data-f="product">Product</button><button data-f="campaign">Campaigns</button>
+  </div>
+  <div class="masonry" id="gallery">
+    <figure data-c="campaign"><img src="assets/img/d-yt-carousel.webp" alt="YouTube SEO tips carousel" loading="lazy"></figure>
+    <figure data-c="campaign"><img src="assets/img/d-gads-1.webp" alt="Google Ads creative for a cleaning business" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-may13.webp" alt="Hostnin May creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-hn12.webp" alt="Hostnin VPS creative" loading="lazy"></figure>
+    <figure data-c="campaign"><img src="assets/img/d-wc.webp" alt="World Cup .com campaign" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-aug15.webp" alt="Hostnin August creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-aisha3.webp" alt="Hostnin brand ad" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-may1.webp" alt="Hostnin May creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-slow6.webp" alt="Slow speed campaign creative" loading="lazy"></figure>
+    <figure data-c="campaign"><img src="assets/img/d-may30.webp" alt=".com domain offer" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-aug21.webp" alt="Hostnin August creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-hn13.webp" alt="Hostnin security creative" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-may43.webp" alt="Hostnin May creative" loading="lazy"></figure>
+    <figure data-c="campaign"><img src="assets/img/d-may18.webp" alt="Who will win campaign" loading="lazy"></figure>
+    <figure data-c="campaign"><img src="assets/img/d-gads-2.webp" alt="Google Ads creative for a cleaning business" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-aisha4.webp" alt="Hostnin brand ad" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-aug7.webp" alt="Jummah Mubarak creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-slow17.webp" alt="Slow speed campaign creative" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-may12.webp" alt="Hostnin May creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-aisha1.webp" alt="Hostnin brand ad" loading="lazy"></figure>
+    <figure data-c="culture"><img src="assets/img/d-aug34.webp" alt="Hostnin August creative" loading="lazy"></figure>
+    <figure data-c="product"><img src="assets/img/d-slow1.webp" alt="Slow speed campaign creative" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section id="work" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">06 · Client work</div><h2>Brands I've built for, beyond Hostnin.</h2></div><p>E-commerce shops, founders and freelance clients across Bangladesh and abroad.</p></div>
+  <div class="cards">
+    <article class="card reveal">
+      <div class="media"><img src="assets/img/c-futurewish1.png" alt="FutureWish Education live homepage" loading="lazy"><img src="assets/img/c-futurewish2.png" alt="FutureWish university directory" loading="lazy"></div>
+      <div class="body"><div class="kicker">Web development &middot; Malaysia (Live .com)</div><h3><a href="https://futurewishedu.com" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">FutureWish Education (futurewishedu.com &#8599;)</a></h3><p>Full 6-page international education consultancy website with a searchable Malaysian university portal, automated lead routing and a custom Owner Admin CMS.</p></div>
+    </article>
+    <article class="card reveal">
+      <div class="media"><img src="assets/img/c-bongolima.webp" alt="Bongolima cover" loading="lazy"><img src="assets/img/c-saree.webp" alt="Saree product photo" loading="lazy"></div>
+      <div class="body"><div class="kicker">E-commerce · Brand & content</div><h3>Bongolima baby saree</h3><p>Page covers, product photography direction and content for a children's saree boutique, plus the customer review flow on Messenger.</p></div>
+    </article>
+    <article class="card reveal">
+      <div class="media"><img src="assets/img/c-rug1.webp" alt="Rug ad" loading="lazy"><img src="assets/img/c-rug3.webp" alt="Bath mat ad" loading="lazy"></div>
+      <div class="body"><div class="kicker">E-commerce · Ad creatives</div><h3>Home décor ad set</h3><p>A ten-piece ad image set for rugs, bath mats and mirrors, each product shown in a styled room.</p></div>
+    </article>
+    <article class="card reveal">
+      <div class="media"><img src="assets/img/f-omni.webp" alt="Omnichannel brand optimization cover" loading="lazy"><img src="assets/img/f-listen.webp" alt="Sounding board cover" loading="lazy"></div>
+      <div class="body"><div class="kicker">Freelance · Upwork</div><h3>Omnichannel brand optimization</h3><p>Turning a business's social profiles into client-converting assets, with growth strategy and Meta tracking audits for clients in the US.</p></div>
+    </article>
+    <article class="card reveal">
+      <div class="media"><img src="assets/img/c-noksha.webp" alt="Noksha Panjabi logo" loading="lazy"><img src="assets/img/f-wp.webp" alt="WordPress gig cover" loading="lazy"></div>
+      <div class="body"><div class="kicker">Branding · Gig covers</div><h3>Logos & service covers</h3><p>Brand marks for fashion shops and marketplace covers for web, WordPress and automation services.</p></div>
+    </article>
+  </div>
+  <div class="brands">
+    <div class="brand reveal"><b>5</b><h4>SaaS & technology</h4><p>Hostnin, HostFame, TalkFuze, SpotFuze, RankFuze</p></div>
+    <div class="brand reveal"><b>9+</b><h4>Founder branding</h4><p>Personal brands for founders and executives</p></div>
+    <div class="brand reveal"><b>8</b><h4>Agencies & orgs</h4><p>Spotlight Creative, DesignPort BD, eLearn IT and more</p></div>
+    <div class="brand reveal"><b>13</b><h4>E-commerce & retail</h4><p>Sadia Online Shop, Boss Mart BD, Rahman Store and more</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="head reveal"><div><div class="num">07 · About</div><h2>Growth, brand and the customer, in one seat.</h2></div></div>
+  <div class="about">
+    <div class="reveal">
+      <p>As Chief Growth Officer of the Hostnin ecosystem, I led digital presence, organic marketing and branding across six SaaS and tech brands, making sure every customer got a first reply on time, every time.</p>
+      <p>Before that I managed social media at DesignPort BD, led digital marketing at InfoServe IT, mentored support teams, and worked with clients in the UK, USA and Canada.</p>
+      <p>Lately I've been building a content engine with AI: scripted, voiced motion videos for SaaS and e-commerce brands, made fast without losing quality.</p>
+      <div class="chips">
+        <span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">Google AI tools</span><span class="chip">Meta Business Suite</span><span class="chip">WHMCS</span><span class="chip">WordPress</span><span class="chip">Canva</span><span class="chip">Google Workspace</span><span class="chip">CRM systems</span>
+      </div>
+    </div>
+    <div class="skills reveal">
+      <div class="skill"><h3>Growth & Brand</h3><ul><li>Executive & founder branding</li><li>Organic community growth</li><li>Google & Facebook campaigns</li><li>Blue badge verification</li></ul></div>
+      <div class="skill"><h3>Customer Success</h3><ul><li>Omnichannel ticket control</li><li>100% first response SLA</li><li>Retention strategy</li><li>Reputation & feedback loops</li></ul></div>
+      <div class="skill"><h3>Content & Motion</h3><ul><li>Scripted motion videos</li><li>Social creative series</li><li>Thumbnails & covers</li><li>AI content workflows</li></ul></div>
+      <div class="skill"><h3>Operations & QA</h3><ul><li>Workflow optimization</li><li>Domain & hosting ops</li><li>Feature & usability testing</li><li>Bug documentation</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="process" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">08 · My creative process</div><h2>From objective to finished film, in seven steps.</h2></div></div>
+  <div class="steps">
+    <div class="step reveal"><b>01</b><h3>Understand</h3><p>Identify the audience, marketing objective, key message and desired action.</p></div>
+    <div class="step reveal"><b>02</b><h3>Ideate</h3><p>Develop concepts, hooks and story approaches that fit the brand and the campaign goal.</p></div>
+    <div class="step reveal"><b>03</b><h3>Plan</h3><p>Structure the script, scenes, voiceover, visual references and production workflow.</p></div>
+    <div class="step reveal"><b>04</b><h3>Produce</h3><p>Use AI-assisted tools to create scenes, sync narration, and add transitions and sound.</p></div>
+    <div class="step reveal"><b>05</b><h3>Review</h3><p>Check message clarity, visual consistency, pacing and narration sync.</p></div>
+    <div class="step reveal"><b>06</b><h3>Refine</h3><p>Fix production issues, improve the workflow and create variations where needed.</p></div>
+    <div class="step reveal"><b>07</b><h3>Deliver</h3><p>Prepare the final video in the right format for each platform.</p></div>
+  </div>
+  <div class="thinking reveal">
+    <h3>Creative thinking &amp; problem solving</h3>
+    <div>
+      <p>My approach goes beyond assembling visuals. I start by understanding the message, find the problem the audience faces, and turn that insight into a clear visual story.</p>
+      <p>I keep refining my workflow: reviewing production issues, improving scene transitions, aligning voiceovers with visuals, and exploring other creative directions.</p>
+      <p>My goal is content that is not only engaging to watch, but meaningful, purposeful and aligned with the brand&rsquo;s marketing objectives.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="concepts" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">09 · Creative video concepts</div><h2>Ideas, ready for production.</h2></div><p>Each concept starts from a real customer problem and ends with what the brand does about it.</p></div>
+  <div class="concepts">
+    <article class="concept reveal"><div class="cn">Concept 01</div><h3>The Message You Almost Lost</h3><span class="brandtag">TalkFuze</span>
+      <h4>Core idea</h4><p>A potential customer messages a business and gets no timely reply, so they buy from a competitor. Then TalkFuze appears as the way to keep every conversation in one place and reply faster.</p>
+      <h4>Visual direction</h4><p>The incoming message, the missed notification, the customer switching to another business, and finally a unified inbox where conversations are easy to manage.</p>
+      <h4>Objective</h4><p>Show the business cost of slow replies and introduce TalkFuze&rsquo;s value.</p>
+      <div class="hookwrap"><blockquote>&ldquo;Every unanswered message could be a missed opportunity.&rdquo;</blockquote></div></article>
+    <article class="concept reveal"><div class="cn">Concept 02</div><h3>One Inbox, Every Conversation</h3><span class="brandtag">TalkFuze</span>
+      <h4>Core idea</h4><p>A business owner juggles customer chats across many platforms. The screen gets more and more cluttered until TalkFuze brings every conversation together.</p>
+      <h4>Visual direction</h4><p>A fast sequence of scattered notifications and separate inboxes, then a transition into one clean, unified interface.</p>
+      <h4>Objective</h4><p>Show the value of centralized messaging and a more organized workflow.</p>
+      <div class="hookwrap"><blockquote>&ldquo;Your customers are everywhere. Your conversations don&rsquo;t have to be.&rdquo;</blockquote></div></article>
+    <article class="concept reveal"><div class="cn">Concept 03</div><h3>Your Website Is Open 24/7. Is Your Support?</h3><span class="brandtag">Hostnin</span>
+      <h4>Core idea</h4><p>A website keeps attracting visitors after hours, but they leave when their questions go unanswered. The film shows how reliable hosting and responsive support shape the customer&rsquo;s experience.</p>
+      <h4>Visual direction</h4><p>A visitor browsing at night, hitting a question, and moving through a clear, professional experience. Clean interface animation, short text, a polished look.</p>
+      <h4>Objective</h4><p>Show why reliable online infrastructure matters and invite viewers to explore Hostnin hosting.</p>
+      <div class="hookwrap"><blockquote>&ldquo;Your business doesn&rsquo;t close when your office does.&rdquo;</blockquote></div></article>
+  </div>
+</div></section>
+
+<section id="experience" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">10 · Experience</div><h2>Where I've worked.</h2></div></div>
+  <div class="tl">
+    <div class="row lead reveal"><div class="when">May 2024 – Present</div><h3>Chief Growth Officer<small>Hostnin Ecosystem</small></h3><p>Growth, organic marketing and branding for Hostnin, HostFame, TalkFuze, SpotFuze, RankFuze and Spotlight Creative. 100% first response SLA on chat and tickets with 24/7 coverage. Billing and workflow support for leadership, plus feature QA before release.</p></div>
+    <div class="row reveal"><div class="when">Oct 2022 – Apr 2024</div><h3>Social Media Manager<small>DesignPort BD</small></h3><p>Campaigns, organic strategy, content calendars, community moderation and weekly channel reports.</p></div>
+    <div class="row reveal"><div class="when">Jan 2023 – Feb 2024</div><h3>Digital Marketing Expert & HR Admin<small>InfoServe IT Limited</small></h3><p>Marketing strategy for sales, team operations, and projects including cP Hosting World, OnceCard Technology and Themerx.</p></div>
+    <div class="row reveal"><div class="when">2023 – 2024</div><h3>Support Mentor<small>SBFOI Institute · Expert IT Park</small></h3><p>Trained support staff on escalation paths, customer communication and ticket systems.</p></div>
+    <div class="row reveal"><div class="when">2022 – Present</div><h3>Freelance Growth & Marketing Specialist<small>Clients in the UK, USA and Canada</small></h3><p>Growth strategy, ad tracking audits and brand setup for international businesses.</p></div>
+    <div class="row reveal"><div class="when">2020 – Present</div><h3>BSS, Economics<small>Govt. P.C. College, Bagerhat</small></h3><p>Campus Ambassador. Interested in international affairs and English literature.</p></div>
+  </div>
+</div></section>
+
+<section id="certs" style="padding-top:0"><div class="wrap">
+  <div class="head reveal"><div><div class="num">11 · Certifications</div><h2>Learning never stopped.</h2></div><p>7 Google certifications (Analytics, Google Ads Search, Video, Display, Measurement), Wadhwani Foundation, Keeron and Hostnin Academy.</p></div>
+  <div class="certs">
+    <div class="cert tall reveal"><img src="assets/img/cert-ambassador.webp" alt="Campus Ambassador card" loading="lazy"><div><b>Campus Ambassador</b><span>Govt. P.C. College, Bagerhat</span></div></div>
+    <div class="cert reveal"><img src="assets/img/cert-master.webp" alt="Master graduation certificate" loading="lazy"><div><b>Technical CGO Mastery</b><span>Master graduation, July 2026</span></div></div>
+    <div class="cert reveal"><img src="assets/img/cert-p2.webp" alt="Hostnin Academy certificate" loading="lazy"><div><b>Hostnin Academy</b><span>Phase certificates 2, 4 and 5</span></div></div>
+    <div class="cert reveal"><img src="assets/img/cert-gads-display.webp" alt="Google Ads Display certified" loading="lazy"><div><b>Google Ads Display</b><span>Google certification</span></div></div>
+    <div class="cert reveal"><img src="assets/img/cert-gads-video.webp" alt="Google Ads Video certified" loading="lazy"><div><b>Google Ads Video</b><span>Google certification</span></div></div>
+  </div>
+</div></section>
+
+<div class="wrap" id="contact">
+  <div class="contact reveal">
+    <div><h2 class="serif">Need one person who can run your whole online growth? Let's talk.</h2></div>
+    <div>
+      <ul>
+        <li><span>Email</span><a href="mailto:ayshamim.me@gmail.com">ayshamim.me@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/company/89904646/" target="_blank" rel="noopener">Aisha Siddika Mim · 1,600+ followers &rarr;</a></li>
+        <li><span>CV</span><a href="assets/Aisha-Siddika-Mim-CV.pdf" download>Download my CV (PDF, 2 pages)</a></li>
+        <li><span>Based in</span>Bangladesh · available for remote work (GMT+6)</li>
+      </ul>
+      <div class="cta" style="margin-top:26px"><a class="btn" href="mailto:ayshamim.me@gmail.com">Send an email</a><a class="btn ghost" href="https://www.linkedin.com/company/89904646/" target="_blank" rel="noopener">LinkedIn Page</a><a class="btn ghost" href="assets/Aisha-Siddika-Mim-CV.pdf" download>Download CV</a></div>
+    </div>
+  </div>
+  <footer><span>© 2026 Aisha Siddika Mim</span><span>Growth Partner · AI Motion Video &amp; Digital Marketing</span></footer>
+</div>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><div id="lbBody"></div></div>
+
+<script>
+const films=[
+ ['ai-journey','My AI journey','Personal film'],
+ ['tf-seven-features','Seven features','TalkFuze · Bangla'],
+ ['en-afraid','Afraid to let go','TalkFuze · English'],
+ ['en-voice','Two minute voice note','TalkFuze · English'],
+ ['hostnin-bdix','BDIX hosting','Hostnin · Promo'],
+ ['hostnin-order-flow','How to order','Hostnin · Promo']
+];
+const reels=document.getElementById('reels');
+films.forEach(([id,t,s])=>{
+  const a=document.createElement('div');a.className='reel reveal';
+  a.innerHTML=`<div class="frame"><img src="assets/video/${id}.webp" alt="${t}" loading="lazy"><span class="tag">${s.split(' · ')[0]}</span><span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#14161a"/></svg></span></div><div class="vmeta"><b>${t}</b><span>${s}</span></div>`;
+  a.onclick=()=>openFilm(id);
+  reels.appendChild(a);
+});
+const lb=document.getElementById('lb'),body=document.getElementById('lbBody');
+function openLB(html){body.innerHTML=html;lb.classList.add('open');document.body.style.overflow='hidden'}
+function closeLB(){lb.classList.remove('open');body.innerHTML='';document.body.style.overflow=''}
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))closeLB()};
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
+const WIDE=new Set(['bn-notereply','bn-showreel','bn-writeonce','bn-everychat','bn-iconlaunch','bn-nobodywaits','bn-launch','silence','bn-silence','bn-oneplace','bn-sellsmart','two-out-of-five','en-afraid','en-voice','tf-300-comments','tf-missed-calls','tf-seven-features','ai-journey','hostnin-bdix','hostnin-order-flow']);
+function openFilm(id){
+  if(!WIDE.has(id)){openLB(`<video src="assets/video/${id}.mp4" poster="assets/video/${id}.webp" controls autoplay playsinline></video>`);return}
+  const show=(wide,t)=>{body.innerHTML=`<div class="film"><div class="fmt"><button data-f="w" class="${wide?'on':''}">16:9 · YouTube</button><button data-f="t" class="${wide?'':'on'}">9:16 · Reels</button></div><video class="${wide?'w':'t'}" src="assets/video/${id}${wide?'-wide':''}.mp4" controls autoplay playsinline></video></div>`;
+    const v=body.querySelector('video'); if(t) v.addEventListener('loadedmetadata',()=>{v.currentTime=Math.min(t,v.duration-0.2)},{once:true});
+    body.querySelectorAll('.fmt button').forEach(b=>b.onclick=e=>{e.stopPropagation();show(b.dataset.f==='w',v.currentTime)});};
+  openLB('');show(innerWidth>innerHeight,0);
+}
+document.getElementById('showreel').onclick=()=>openLB(`<video src="assets/video/showreel.mp4" poster="assets/video/showreel.webp" controls autoplay playsinline style="max-width:min(1100px,100%)"></video>`);
+document.querySelectorAll('.case [data-v],.mini [data-v],.tvid[data-v]').forEach(el=>el.onclick=()=>openFilm(el.dataset.v));
+document.querySelectorAll('.board img,.rcase img,.thumbs img,.masonry img,.card .media img,.cert img').forEach(i=>i.onclick=()=>openLB(`<img src="${i.src}" alt="${i.alt}">`));
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('#gallery figure').forEach(f=>f.classList.toggle('hide',b.dataset.f!=='all'&&f.dataset.c!==b.dataset.f));
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
+</script>
+</body>
+</html>
